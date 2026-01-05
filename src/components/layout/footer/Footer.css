@@ -1,0 +1,99 @@
+.footer-section {
+    width: 1080px;
+    margin: 96px 104px 35px 104px;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.join-the-community {
+    width: 202px;
+    height: 159px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.join-the-community > img {
+    width: 138px;
+    height: auto;
+}
+
+.join-the-community p {
+    font-size: 20px;
+    letter-spacing: 0.48px;
+}
+
+.logos {
+    display: flex;
+    gap: 20px;
+}
+
+.links-section {
+    width: 82px;
+    height: 159px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.links-section p:first-child {
+    font-size: 20px;
+    letter-spacing: 0.48px;
+    padding-bottom: 10px;
+}
+
+.stay-in-loop {
+    width: 462px;
+    height: 159px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.stay-in-loop p:first-child {
+    font-size: 35px;
+    letter-spacing: 0.48px;
+}
+
+.stay-in-loop p:nth-child(2) {
+    width: 380px;
+    line-height: 26px;
+    letter-spacing: 0.48px;
+}
+
+.sign-up-section {
+    width: 462px;
+    height: 40px;
+    display: flex;
+    gap: 8px;
+}
+
+.sign-up-section input {
+    width: 327px;
+    height: 40px;
+    border-radius: 20px;
+    border: 1px solid #F6F6F6;
+    background-color: #F6F6F6;
+    padding: 12px 32px;
+}
+
+.sign-up-section input::placeholder {
+    font-size: 14px;
+    color: #2F2F2F5C;
+    letter-spacing: 0.48px;
+}
+
+.section-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+span {
+    color: #FF7F96;
+}

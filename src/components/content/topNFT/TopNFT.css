@@ -1,0 +1,16 @@
+.topnft-section {
+    margin: 104px 109px 0px 109px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.topnft-section p {
+    font-size: 64px;
+    letter-spacing: 0.48px;
+}
+
+.topnft-cards {
+    margin-bottom: 48px;
+}

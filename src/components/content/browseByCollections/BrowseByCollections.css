@@ -1,0 +1,30 @@
+.browse-column {
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.browse-header {
+    font-size: 64px;
+    letter-spacing: 0.48px;
+}
+
+.browse-collections {
+    display: flex;
+    gap: 63px;
+}
+
+.browse-item {
+    width: 358px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.browse-item p {
+    padding: 29px 50px;
+    font-size: 26px;
+    font-weight: 700;
+}

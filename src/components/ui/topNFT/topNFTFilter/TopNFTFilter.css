@@ -1,0 +1,9 @@
+.nft-list {
+    width: 1072px;
+    height: 618px;
+    display: grid;
+    grid-template-columns: repeat(3, 332px);
+    grid-template-rows: 290px 290px;
+    row-gap: 40px;
+    column-gap: 38px;
+}

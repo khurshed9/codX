@@ -1,0 +1,51 @@
+
+.uni-button  {
+    background: #2F2F2F;
+    color: #FFFFFF;
+    letter-spacing: 0.48px;
+    text-align: center;
+}
+
+.primary {
+    width: 144px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.secondary {
+    width: 134px;
+    height: 44px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.48px;
+    transition: all 0.3s ease-in-out;
+}
+
+.secondary:hover {
+    border-radius: 20px;
+    transform: scale(0.95);
+    background-color: rgba(47, 47, 47, 0.93);
+}
+
+.about {
+    width: 166px;
+    height: 44px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.3s ease-in-out;
+}
+
+.about:hover {
+    border-radius: 20px;
+    transform: scale(0.95);
+    background-color: rgba(47, 47, 47, 0.71);
+}
+
+.outline {
+    width: 79px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+}

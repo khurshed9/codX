@@ -1,0 +1,27 @@
+.about-section {
+    margin-top: 40px;
+}
+
+.about-header {
+    width: 610px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    margin: 120px auto;
+}
+
+.about-header p:first-child {
+    font-size: 64px;
+    letter-spacing: 0.48px;
+}
+
+.about-header p:last-child {
+    font-size: 17px;
+    letter-spacing: 0.48px;
+    line-height: 26px;
+}
+
+.employees {
+    margin-bottom: 96px;
+}

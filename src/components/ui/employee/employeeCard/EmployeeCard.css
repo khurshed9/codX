@@ -1,0 +1,56 @@
+.employee-card {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 64px;
+    margin-bottom: 50px;
+    opacity: 0;
+    transform: translateY(10px);
+    animation: animate 0.5s ease forwards;
+}
+
+.employee-info {
+    width: 552px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 50px;
+}
+
+.employee-info p:first-child {
+    color: #FF7F96;
+    font-size: 16px;
+    letter-spacing: 0.48px;
+}
+
+.employee-info p:nth-child(2) {
+    font-size: 36px;
+    letter-spacing: 0.48px;
+    line-height: 36px;
+    width: 341px;
+}
+
+.employee-info p:last-child {
+    font-size: 20px;
+    letter-spacing: 0.48px;
+    line-height: 26px;
+    width: 477px;
+}
+
+.employee-img {
+    width: 552px;
+    height: 395px;
+}
+
+.employee-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: inherit;
+}
+
+@keyframes animate {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

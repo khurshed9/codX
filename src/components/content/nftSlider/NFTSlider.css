@@ -1,0 +1,31 @@
+.nft-slider {
+    overflow: hidden;
+    width: 100%;
+}
+
+.nft-track {
+    display: flex;
+    gap: 10px;
+    animation: scroll-left 25s linear infinite;
+}
+
+.nft-track img {
+    width: 152px;
+    height: auto;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.nft-track img:hover {
+    transform: scale(0.95);
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}

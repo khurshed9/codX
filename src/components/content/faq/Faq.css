@@ -1,0 +1,30 @@
+.faq-section {
+    width: 1080px;
+    height: auto;
+    margin: 54px 105px 0px 105px;
+    padding-bottom: 103px;
+}
+
+.faq-section > p {
+    font-size: 64px;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+}
+
+.faq-desc {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.desc-item p {
+    font-size: 22px;
+    letter-spacing: 0.48px;
+}
+
+.desc-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 23px 26px;
+}

@@ -1,0 +1,112 @@
+.hero-section {
+    margin-top: 113px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+    padding-bottom: 185px;
+}
+
+.digital-ex {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 150px;
+}
+
+.digital-ex p:first-child {
+    color: #82CBAC;
+    font-size: 13px;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+}
+
+.digital-ex p:nth-child(2) {
+    color: #2F2F2F;
+    font-size: 64px;
+    width: 538px;
+    line-height: 64px;
+    letter-spacing: 0.48px;
+    padding-bottom: 10px;
+}
+
+.digital-ex p:nth-child(3) {
+    color: #2F2F2F;
+    font-size: 17px;
+    line-height: 26px;
+    letter-spacing: 0.48px;
+    width: 425px;
+}
+
+.threeD-characters {
+    width: 600px;
+    height: 510px;
+    position: relative;
+    display: flex;
+}
+
+.card-img-boy {
+    position: absolute;
+    top: 0px;
+    left: 21px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    z-index: 1;
+}
+
+.card-img-girl {
+    position: absolute;
+    top: 100px;
+    left: 195px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    z-index: 2;
+}
+
+.card img:first-child:hover {
+    z-index: 3;
+    transform: scale(1.080);
+}
+
+.card .info {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFFD9;
+    padding: 8px 15px;
+    border-radius: 30px;
+    gap: 8px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.boy .info {
+    position: absolute;
+    top: 15px;
+    left: -40px;
+}
+
+.girl .info {
+    position: absolute;
+    top: 433px;
+    left: 106px;
+}
+
+.card:hover .info {
+    z-index: 3;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.info span {
+    font-size: 12px;
+}
+
+.section-divider {
+    width: 100%;
+    border-bottom: 2px dashed #d9d9d9;
+    margin: 40px 0;
+}

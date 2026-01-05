@@ -1,0 +1,31 @@
+.employee-filter {
+    padding: 0px 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.employee-name {
+    display: flex;
+    gap: 8px;
+}
+
+.employee-btn {
+    width: 180px;
+    height: 50px;
+    border-radius: 30px;
+    border: 2px solid #2F2F2F;
+    font-size: 22px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease-in-out;
+}
+
+.employee-btn:hover {
+    transform: scale(0.90);
+}
+
+.active {
+    background-color: #2F2F2F;
+    color: white;
+}
+
+
